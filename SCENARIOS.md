@@ -1,6 +1,6 @@
 # Control scenarios
 
-Each scenario is self-contained and uses synthetic evidence. Start a fresh conversation in the Toolkit workspace, paste only the chosen scenario, and save the response before opening the answer checks in [Practice prompts and answer checks](REVIEW-EXERCISES.md#control-scenario-answer-checks).
+Each scenario is self-contained and uses synthetic evidence. Start a fresh conversation in the Toolkit workspace, paste only the chosen scenario, and save the response before opening the answer checks in [Practice prompts and answer checks](https://github.com/kseniyabaranava/product-delivery-toolkit/wiki/Review-Rubrics#control-scenario-answer-checks).
 
 ## 1. Demo copy edit
 
