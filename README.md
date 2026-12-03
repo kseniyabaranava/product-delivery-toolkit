@@ -37,4 +37,4 @@ python3 scripts/role-prompt.py --role qa_reviewer
 
 [Toolkit Wiki](https://github.com/kseniyabaranava/product-delivery-toolkit/wiki) · [Setup and compatibility](https://github.com/kseniyabaranava/product-delivery-toolkit/wiki/Getting-Started) · [Verification and releases](https://github.com/kseniyabaranava/product-delivery-toolkit/wiki/Verification-and-Releases)
 
-Try the [three synthetic control scenarios](SCENARIOS.md) after the catalog exercise.
+After the catalog exercise, try the [workbook cutover review](examples/workbook-cutover.md) or one of the [three synthetic control scenarios](SCENARIOS.md).
