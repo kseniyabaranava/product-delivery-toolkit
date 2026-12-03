@@ -20,7 +20,13 @@ sqlite3 -header -column :memory: < scripts/reconcile-catalog.sql
 
 The first import matches the expected catalog. The retry reports duplicate rows for A and C.
 
-If your client lacks a named-agent selector, use the skill in a fresh conversation or generate a role prompt locally with Python 3.11 or later.
+If the skill is unavailable in your client, generate the complete demo prompt with Python 3.11 or later. Run the command from the folder containing this README, or pass the absolute path to the script. Paste the output into a fresh conversation.
+
+```sh
+python3 scripts/role-prompt.py --demo
+```
+
+For your own task, generate a role prompt and fill in the task and allowed evidence.
 
 ```sh
 python3 scripts/role-prompt.py --list
