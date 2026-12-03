@@ -17,4 +17,10 @@ The skill snapshot SHA-256 was `2c6de917a89fdffba49909a136f4a16e30ed20f4d025b0e9
 | [Tilda form](SCENARIOS.md#3-tilda-form-confirmation-versus-receipt) | Integration QA | Pass | The reviewer recorded browser confirmation separately, failed delivery at the agreed deadline and required a fresh synthetic submission with confirmed receipt. |
 | Portable role prompts | Local tooling | Pass | All 17 generated prompts matched the role instructions in their TOMLs. An unknown role was rejected. |
 
-These are Toolkit checks using synthetic inputs. They provide no execution evidence for a real deployment, workbook or form. The installed CLI’s named-agent selector was unavailable in the previously tested configuration. Direct selection and execution of all 17 named agents remains unverified. The README documents the skill and portable-prompt paths.
+These are Toolkit checks using synthetic inputs. They provide no execution evidence for a real deployment, workbook or form. At the time of this run, direct launch of the 17 named agents was unverified. The README documents the skill and portable-prompt paths.
+
+## Native-agent follow-up
+
+On 3 December 2026, Codex CLI `0.173.0-alpha.4.1` launched and completed all 17 configured named agents from Toolkit v1.0.0 at `77f8501`. The client recorded native `agent_type` selections and matching child-session evidence. Eleven roles met the rubric on the initial prompt. Six passed after a focused prompt clarification. The run completed 23 child turns in total. The role configurations stayed the same.
+
+The test used the synthetic catalog exercise, model `gpt-6.2-sol`, a trusted isolated workspace and read-only sandbox. The verified client used `multi_agent_v2` and the experimental `multi_agent_v2_dynamic_tools` flag. Compatibility outside that setup remains unverified. [Results by role](https://github.com/kseniyabaranava/product-delivery-toolkit/issues/7#issuecomment-7387113962)
