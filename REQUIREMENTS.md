@@ -6,7 +6,7 @@ A newcomer can discover the repository skill in a clean workspace. For a copy-on
 
 ## R2. Role access
 
-Users can choose an advisory role through the skill and can generate a prompt for each of the 17 role definitions. The helper rejects unknown role names. All 17 generated prompts were checked against their definitions. Direct execution of all named agents is a separate verification item. [Run record](ACCEPTANCE.md#run-record) · [Client limitation](REVIEW-EXERCISES.md#local-verification)
+Users can choose an advisory role through the skill and can generate a prompt for each of the 17 role definitions. The helper rejects unknown role names. All 17 generated prompts were checked against their definitions. A later run also confirmed direct launch and completion of each named agent in the documented Codex CLI configuration. [First-version run](ACCEPTANCE.md#run-record) · [Native-agent follow-up](ACCEPTANCE.md#native-agent-follow-up)
 
 ## R3. Evidence-based release decisions
 
