@@ -2,6 +2,8 @@
 
 A Codex toolkit for reviewing requirements, testing acceptance criteria, and making release decisions based on evidence. Start with a synthetic catalog-import exercise.
 
+[Read the portfolio case](https://github.com/kseniyabaranava/product-delivery-toolkit/wiki/Portfolio-Case) · [See the product brief](https://github.com/kseniyabaranava/product-delivery-toolkit/wiki/Product-Brief)
+
 ## Start
 
 1. Open this folder as a Codex workspace and start a new conversation. If you copy the toolkit, include the hidden `.agents` and `.codex` directories.
