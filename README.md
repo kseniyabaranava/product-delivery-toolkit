@@ -27,7 +27,7 @@ The script prints text locally. When using the printed prompt, apply permissions
 
 For reviews, the agent configurations disable shell, apps, plugins and memories. Agent guidance and feature toggles supplement the parent session's permissions. When run independently, use a workspace containing only the intended review inputs. The release decision belongs to the project owner.
 
-[Try the catalog importer exercise](EXERCISE.md)
+[Try the catalog importer exercise](EXERCISE.md) · [Portfolio case](CASE-STUDY.md) · [Project backlog](BACKLOG.md) · [Sources](SOURCES.md)
 
 For project planning, backlog prioritization and risk, use the [project management playbook](.agents/skills/product-delivery-review/references/project-management.md).
 
